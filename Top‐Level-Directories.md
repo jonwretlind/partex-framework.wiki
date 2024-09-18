@@ -1,3 +1,4 @@
+<pre>
 ├── layouts                         // JSON page schema                             __
 ├── node_modules                    // All node modules                             __
 ├── public                          // All static HTML, CSS, JS                     __ 
@@ -21,4 +22,5 @@
 │   └── schema                      // Dummy scehma/data used in prototype          __
 ├── routes                          // General routing for template engine          __
 ├── scss                            // Base SCSS styles                             __
-└── templates                       // Base \ and \ for prototype       __
+└── templates                       // Base HEAD and FOOTER for prototype           __
+</pre>
