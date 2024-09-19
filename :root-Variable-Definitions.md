@@ -37,3 +37,19 @@ For consistency, :root level CSS variables are used throughout the template engi
 
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,500;0,700;1,300;1,500;1,700&display=swap');
 </pre>
+
+### Mobile Variable Alterations
+Breakpoint: 1024px
+<pre>
+  //variable overrides
+  :root {
+    // colors
+    --soft-gray:   rgb(245, 243, 237);
+    // units
+    --unit:           calc(100vw * .03125); // 1/32 of the viewport
+    --half-grid-unit: calc(var(--unit) * 2); // 1/32
+    --grid-unit:      calc(var(--unit) * 4); // 1/16
+    --page-width:     calc(var(--grid-unit) * 8);
+    --content-width:  calc(var(--grid-unit) * 6);
+  }
+</pre>
