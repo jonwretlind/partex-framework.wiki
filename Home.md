@@ -7,3 +7,4 @@ This is the documentation Wiki for the Partex front-end framework project. Here,
 * [Initial Usability Test Prototype](https://www.figma.com/proto/Zj5iqZmZbzf1HcOjwelrlW/Wireframes-Draft-1?node-id=0-1&t=uSrWTl7a8cHhaHLB-1)
 * [Visual Design Prototype Figma (Dev Mode Link)](https://www.figma.com/design/V4e3IUvzJDmL6lIhplP51x/Partex-Visual-Design?node-id=0-1&m=dev&t=fHiN5uBLiIrCq5G1-1)
 * [Visual Design Prototype Link](https://www.figma.com/proto/V4e3IUvzJDmL6lIhplP51x/Partex-Visual-Design?node-id=0-1&t=fHiN5uBLiIrCq5G1-1)
+* [Typography and Styles Quick Reference Page](https://partex-framework-b4c35e6a07b4.herokuapp.com/designSystem)
