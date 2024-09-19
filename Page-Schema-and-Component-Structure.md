@@ -22,7 +22,7 @@ Page templates are defined by JSON files in the <pre>layouts</pre> directory. Ea
 ### HTML Components
 Found in <pre>public > components</pre>
 <pre>
-<!-- Home page content 
+<!-- Home page content -->
 <content>
         <!-- insert page content hooks here -->
          {{ home-hero-carousel }}
@@ -34,7 +34,6 @@ Found in <pre>public > components</pre>
          {{ who-we-are-section }}
 </content>
 <link rel="stylesheet" href="../css/home.css" type="text/css">
--->
 </pre>
 
 ### CSS Components
