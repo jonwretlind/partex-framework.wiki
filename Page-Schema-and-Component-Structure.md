@@ -21,8 +21,8 @@ Page templates are defined by JSON files in the <pre>layouts</pre> directory. Ea
 
 ### HTML Components
 Found in <pre>public > components</pre>
-<code>
-<!-- Home page content -->
+<pre>
+<!-- Home page content 
 <content>
         <!-- insert page content hooks here -->
          {{ home-hero-carousel }}
@@ -34,8 +34,8 @@ Found in <pre>public > components</pre>
          {{ who-we-are-section }}
 </content>
 <link rel="stylesheet" href="../css/home.css" type="text/css">
-
-</code>
+-->
+</pre>
 
 ### CSS Components
 These plain CSS stylesheets are named exactly as their matching HTML components, and are found in <pre>public > css</pre> directory. Links to them are included in the HTML component.
