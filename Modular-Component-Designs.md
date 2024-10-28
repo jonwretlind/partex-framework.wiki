@@ -1,4 +1,4 @@
-The site is designed for maximum flexibility using a modular component design system. The pages below outline the reusable components and the specific components can be found on the Figma here: https://www.figma.com/design/BHWRk34MAXaqERy3KyTIWJ/Partex-Design-System?m=auto&t=6g32dhRJlqB4nINt-6
+The site is designed for maximum flexibility using a modular component design system. The pages below outline the reusable components and the style details of specific components can be found on the Figma prototype here: https://www.figma.com/design/BHWRk34MAXaqERy3KyTIWJ/Partex-Design-System?m=auto&t=6g32dhRJlqB4nINt-6
 
 ![Partex Design System 1](https://github.com/user-attachments/assets/e4d467d7-07f4-4c71-a2ee-3960eb63a9d1)
 ![Partex Design System 2](https://github.com/user-attachments/assets/75a97455-a913-48ea-9ac4-49b0233ad2fe)
