@@ -13,3 +13,4 @@ The HTML, CSS and JS components are intended to be as portable as possible. Wher
 * [Visual Design Prototype Figma (Dev Mode Link)](https://www.figma.com/design/V4e3IUvzJDmL6lIhplP51x/Partex-Visual-Design?node-id=0-1&m=dev&t=fHiN5uBLiIrCq5G1-1)
 * [Visual Design Prototype Link](https://www.figma.com/proto/V4e3IUvzJDmL6lIhplP51x/Partex-Visual-Design?node-id=0-1&t=fHiN5uBLiIrCq5G1-1)
 * [Typography and Styles Quick Reference Page](https://partex-framework-b4c35e6a07b4.herokuapp.com/designSystem)
+* [Sitemap Oct 2024](https://www.figma.com/design/OFimSEZy0b3uS6ZkTMtGHl/Proposed-Sitemap-OCT-2024?node-id=0-1&t=1IPN4Vwy0ebhBqx6-1)
